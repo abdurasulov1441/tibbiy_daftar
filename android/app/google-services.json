@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "827030990362",
+    "project_id": "tibbiy-daftar",
+    "storage_bucket": "tibbiy-daftar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827030990362:android:8ada92b2876affec4aeba3",
+        "android_client_info": {
+          "package_name": "uz.tibbiy.daftar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI7abdYp1I7rnWiQiYy823NFlbN6BxSCs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

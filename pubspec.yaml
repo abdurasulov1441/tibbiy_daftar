@@ -1,0 +1,62 @@
+name: tibbiy_daftar
+description: "A personal health record app"
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_secure_storage: ^9.2.4
+  flutter_riverpod: ^3.0.3
+  easy_localization: ^3.0.8
+  firebase_messaging: ^16.0.3
+  dio: ^5.9.0
+  logger: ^2.6.2
+  toastification: ^3.0.3
+  flutter_local_notifications: ^19.5.0
+  go_router: ^16.3.0
+  icons_launcher: ^3.0.3
+  firebase_crashlytics: ^5.0.3
+  in_app_update: ^4.2.5
+  flutter_svg: ^2.2.1
+  salomon_bottom_bar: ^3.3.2
+  carousel_slider: ^5.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+icons_launcher:
+  image_path: "assets/icons/logo.png"
+  platforms:
+    android:
+      enable: true
+    ios:
+      enable: true
+
+flutter:
+
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/
+    - assets/translations/
+    - assets/icons/
+    - assets/lotties/
+    - assets/fonts/
+ 
+  fonts:
+    - family: Jost
+      fonts:
+        - asset: assets/fonts/Jost-Regular.ttf
+
